@@ -1,6 +1,6 @@
 # Student Homestay Finder
 
-A  website that connects students of Bahria University, Islamabad with local host families who have a spare room to rent. Built for the CSC-114 Introduction to ICT course project, Fall 2026.
+A website that connects students of Bahria University, Islamabad with local host families who have a spare room to rent. Built for the CSC-114 Introduction to ICT course project, Fall 2026.
 
 ## Purpose
 
